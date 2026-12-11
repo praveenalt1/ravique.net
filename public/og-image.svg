@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <radialGradient id="a" cx="0.85" cy="0.1" r="0.8"><stop offset="0" stop-color="#ea580c" stop-opacity="0.55"/><stop offset="1" stop-color="#0E0A08"/></radialGradient>
+    <linearGradient id="b" x1="0" x2="1"><stop offset="0" stop-color="#C2410C"/><stop offset="1" stop-color="#FB923C"/></linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#a)"/>
+  <rect x="80" y="400" width="160" height="6" rx="3" fill="url(#b)"/>
+  <text x="80" y="200" font-family="Arial, sans-serif" font-size="30" fill="#B8ABA4">Ravique</text>
+  <text x="80" y="290" font-family="Arial, sans-serif" font-size="68" font-weight="700" fill="#fff">One Gateway. Complete</text>
+  <text x="80" y="370" font-family="Arial, sans-serif" font-size="68" font-weight="700" fill="#fff">Control Over Your AI Model APIs.</text>
+  <text x="80" y="480" font-family="Arial, sans-serif" font-size="28" fill="#B8ABA4">ravique.net</text>
+</svg>

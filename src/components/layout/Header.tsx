@@ -106,6 +106,8 @@ export function Header() {
         if (window.history.pushState) {
           window.history.pushState(null, '', href);
         }
+      } else if (window.location.pathname !== '/') {
+        window.location.assign(href === '#home' ? '/' : `/${href}`);
       } else if (href === '#home') {
         window.scrollTo({ top: 0, behavior: 'smooth' });
         if (window.history.pushState) {
@@ -170,9 +172,14 @@ export function Header() {
         {/* Right CTA Action & Mobile Menu Toggle */}
         <div className="flex shrink-0 items-center gap-2">
           <Button
-            href="#contact"
+            href="/product"
+            onClick={(e) => {
+              if (window.location.pathname.replace(/\/+$/, '') === '/product') {
+                e.preventDefault();
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+              }
+            }}
             arrow
-            onClick={(e) => handleNavClick('#contact', e)}
             className="whitespace-nowrap !px-3.5 !py-1.5 text-xs font-semibold sm:!px-4 sm:!py-2 shadow-glow"
           >
             Ravique Nexus X.1
@@ -291,9 +298,15 @@ export function Header() {
                   Sign In
                 </Button>
                 <Button
-                  href="#contact"
+                  href="/product"
+                  onClick={(e) => {
+                    if (window.location.pathname.replace(/\/+$/, '') === '/product') {
+                      e.preventDefault();
+                      setOpen(false);
+                      window.scrollTo({ top: 0, behavior: 'smooth' });
+                    }
+                  }}
                   arrow
-                  onClick={(e) => handleNavClick('#contact', e)}
                   className="w-full justify-center !py-2.5 text-sm shadow-glow"
                 >
                   Ravique Nexus X.1

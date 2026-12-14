@@ -5,6 +5,8 @@ type Variant = 'primary' | 'ghost' | 'dark' | 'outline';
 
 interface ButtonProps {
   href?: string;
+  target?: string;
+  rel?: string;
   variant?: Variant;
   children: ReactNode;
   arrow?: boolean;
@@ -23,6 +25,8 @@ const styles: Record<Variant, string> = {
 
 export function Button({
   href,
+  target,
+  rel,
   variant = 'primary',
   children,
   arrow = false,
@@ -52,7 +56,13 @@ export function Button({
   );
   if (href) {
     return (
-      <a href={href} className={cls} onClick={onClick}>
+      <a
+        href={href}
+        target={target}
+        rel={target === '_blank' ? rel ?? 'noopener noreferrer' : rel}
+        className={cls}
+        onClick={onClick}
+      >
         {content}
       </a>
     );
